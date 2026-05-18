@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read food stories, shawarma trends, and authentic recipes on Tahiby's blog. Discover the best dining experiences in Hyderabad.">
+    <title>Food Blog | Tahiby's Signature Shawarma</title>
+    <link rel="icon" href="images/logo2.png" type="image/png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: #f8f8f8;
+            padding-top: 80px;
+        }
+
+        /* =============== HERO SECTION =============== */
+        .blog-hero {
+            width: 100%;
+            height: 65vh;
+            background: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)),
+                        url('images/2shwrma.jpg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .blog-hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .blog-hero-content h1 {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .blog-hero-content p {
+            font-size: 24px;
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        /* =============== CONTAINER =============== */
+        .blog-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 30px;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 50px;
+        }
+
+        /* =============== FEATURED BLOG =============== */
+        .featured-blog {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 60px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .featured-blog-image {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .featured-blog-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .featured-blog:hover .featured-blog-image img {
+            transform: scale(1.05);
+        }
+
+        .featured-blog-content {
+            padding: 40px;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .blog-date {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .blog-category {
+            display: inline-block;
+            background: #f59e0b;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .featured-blog-content h2 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .featured-blog-content p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .read-more-btn {
+            display: inline-block;
+            background: #f59e0b;
+            color: white;
+            padding: 12px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .read-more-btn:hover {
+            background: #d97706;
+            transform: translateY(-3px);
+        }
+
+        /* =============== BLOG GRID =============== */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 0;
+            transition: all 0.4s ease;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .blog-card:hover {
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+
+        .blog-card-image {
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .blog-card:hover .blog-card-image img {
+            transform: scale(1.1);
+        }
+
+        .blog-card-content {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .blog-card-content h3 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .blog-card-content p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .blog-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .blog-card-meta {
+            font-size: 13px;
+            color: #999;
+        }
+
+        /* =============== SIDEBAR =============== */
+        .blog-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .sidebar-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        .sidebar-box h3 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f59e0b;
+        }
+
+        .search-box {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #eee;
+            border-radius: 50px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: #f59e0b;
+        }
+
+        .recent-posts-list,
+        .tags-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .recent-posts-list a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.3s ease;
+        }
+
+        .recent-posts-list a:hover {
+            color: #f59e0b;
+            padding-left: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f0f0f0;
+            color: #333;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .tag:hover {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .tags-list {
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        /* =============== NEWSLETTER =============== */
+        .newsletter-section {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: white;
+            padding: 60px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .newsletter-section h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-section p {
+            font-size: 16px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 10px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 50px;
+            font-size: 14px;
+            background: white;
+        }
+
+        .newsletter-form input:focus {
+            outline: none;
+        }
+
+        .newsletter-form button {
+            padding: 14px 32px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .newsletter-form button:hover {
+            background: white;
+            color: #f59e0b;
+        }
+
+        /* =============== ANIMATIONS =============== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =============== RESPONSIVE =============== */
+        @media(max-width: 1024px) {
+            .blog-container {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-sidebar {
+                grid-column: 1;
+            }
+
+            .blog-card {
+                grid-template-columns: 200px 1fr;
+            }
+        }
+
+        @media(max-width: 768px) {
+            .blog-hero {
+                height: 50vh;
+            }
+
+            .blog-hero-content h1 {
+                font-size: 42px;
+            }
+
+            .blog-hero-content p {
+                font-size: 18px;
+            }
+
+            .blog-container {
+                padding: 60px 20px;
+                gap: 30px;
+            }
+
+            .blog-card {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-card-image {
+                height: 250px;
+            }
+
+            .featured-blog-content {
+                padding: 30px;
+            }
+
+            .featured-blog-content h2 {
+                font-size: 28px;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .newsletter-form button {
+                width: 100%;
+            }
+
+            .sidebar-box {
+                padding: 20px;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .blog-hero-content h1 {
+                font-size: 32px;
+            }
+
+            .blog-hero-content p {
+                font-size: 16px;
+            }
+
+            .featured-blog-image {
+                height: 250px;
+            }
+
+            .blog-card-content {
+                padding: 20px;
+            }
+
+            .blog-card-content h3 {
+                font-size: 18px;
+            }
+
+            .newsletter-section {
+                padding: 40px 20px;
+            }
+
+            .newsletter-section h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="blog-hero-content">
+            <h1>Food Stories & Blogs</h1>
+            <p>Explore food trends, shawarma stories, and signature flavors</p>
+        </div>
+    </section>
+
+    <!-- Blog Container -->
+    <div class="blog-container">
+        
+        <!-- Main Content -->
+        <main>
+            <!-- Featured Blog -->
+            <article class="featured-blog">
+                <div class="featured-blog-image">
+                    <img src="images/2shwrma.jpg" alt="Why Tahiby's Serves the Best Shawarma in Hyderabad">
+                </div>
+                <div class="featured-blog-content">
+                    <div class="blog-meta">
+                        <span class="blog-date">📅 May 18, 2026</span>
+                        <span class="blog-category">Featured</span>
+                    </div>
+                    <h2>Why Tahiby's Serves the Best Shawarma in Hyderabad</h2>
+                    <p>Discover what makes Tahiby's Signature Shawarma the most authentic and delicious choice in Hyderabad. From hand-marinated chicken to secret in-house sauces, learn the secrets behind our legendary taste that keeps customers coming back...</p>
+                    <a href="#" class="read-more-btn">Read Full Story</a>
+                </div>
+            </article>
+
+            <!-- Blog Grid -->
+            <section class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/side-view-man-holds-tray-with-chicken-doner-pita-bread-with-ketchup-mayonnaise-french-fries-vegetable-salad-board.jpg" alt="Classic vs Special Shawarma">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 15, 2026</span>
+                                <span class="blog-category">Food Guide</span>
+                            </div>
+                            <h3>Chicken Shawarma Classic vs Special: Which One is Right for You?</h3>
+                            <p>Understand the key differences between our classic and special shawarma. Learn how our chefs prepare each version differently and which one matches your taste preferences...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">5 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/savory-meat-wrap-with-fresh-vegetables.jpg" alt="Middle Eastern Food Trends">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 12, 2026</span>
+                                <span class="blog-category">Trends</span>
+                            </div>
+                            <h3>Why Middle Eastern Flavors Are Trending in Hyderabad</h3>
+                            <p>Explore why shawarmas, falafel wraps, and Middle Eastern cuisine have become increasingly popular in Hyderabad. Discover the cultural and culinary reasons behind this food revolution...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">7 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/11f43349-9cd6-4ee1-a918-797682eb6aeb.jpg" alt="Best Evening Snacks">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 10, 2026</span>
+                                <span class="blog-category">Lifestyle</span>
+                            </div>
+                            <h3>Best Evening Snacks in Hyderabad: A Food Lover's Guide</h3>
+                            <p>Looking for the perfect evening snack in Hyderabad? From crispy fries to loaded wraps, discover our guide to the best affordable and delicious evening food options...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">6 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/c387ab4c-f364-4e8b-90f5-130fe4d8826f.jpg" alt="Protein-Rich Food Options">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 8, 2026</span>
+                                <span class="blog-category">Nutrition</span>
+                            </div>
+                            <h3>High-Protein Shawarmas: Healthy Eating Without Compromising Taste</h3>
+                            <p>Discover how to enjoy delicious shawarmas while maintaining a protein-rich diet. Learn about our nutritional options and how our meals fit into a balanced lifestyle...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">8 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/burritos-wraps-with-minced-beef-vegetables-wooden-surface.jpg" alt="Perfect Combo Meals">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 5, 2026</span>
+                                <span class="blog-category">Tips</span>
+                            </div>
+                            <h3>Perfect Combo Meals: How to Order Like a Pro at Tahiby's</h3>
+                            <p>Master the art of ordering the perfect combo meal. Learn our insider tips on which combinations pair best together and how to customize your meal...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">5 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="images/shwrma.jpg" alt="Vegetarian Shawarma Options">
+                    </div>
+                    <div class="blog-card-content">
+                        <div>
+                            <div class="blog-meta">
+                                <span class="blog-date">📅 May 1, 2026</span>
+                                <span class="blog-category">Vegetarian</span>
+                            </div>
+                            <h3>Falafel Wrap vs Paneer Wrap: A Vegetarian's Delight</h3>
+                            <p>Vegetarians rejoice! Explore our complete vegetarian shawarma options. Learn what makes our falafel crispy on the outside and fluffy inside, and discover the paneer wraps...</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <span class="blog-card-meta">6 min read</span>
+                            <a href="#" class="read-more-btn" style="font-size: 12px; padding: 8px 20px;">Read More</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Newsletter Section -->
+            <section class="newsletter-section">
+                <h2>Subscribe to Our Food Blog</h2>
+                <p>Get the latest food stories, recipes, and special offers delivered to your inbox every week</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="blog-sidebar">
+            <!-- Search Box -->
+            <div class="sidebar-box">
+                <div class="search-box">
+                    <input type="text" placeholder="Search articles...">
+                </div>
+            </div>
+
+            <!-- Recent Posts -->
+            <div class="sidebar-box">
+                <h3>Recent Posts</h3>
+                <div class="recent-posts-list">
+                    <a href="#">Why Tahiby's Serves the Best Shawarma</a>
+                    <a href="#">Classic vs Special: Which One is Right?</a>
+                    <a href="#">Middle Eastern Flavors Trending in Hyderabad</a>
+                    <a href="#">Best Evening Snacks in Hyderabad</a>
+                    <a href="#">Perfect Combo Meals Guide</a>
+                    <a href="#">Vegetarian Shawarma Options</a>
+                </div>
+            </div>
+
+            <!-- Popular Tags -->
+            <div class="sidebar-box">
+                <h3>Popular Tags</h3>
+                <div class="tags-list">
+                    <a href="#" class="tag">Shawarma</a>
+                    <a href="#" class="tag">Hyderabad</a>
+                    <a href="#" class="tag">Food</a>
+                    <a href="#" class="tag">Combo Meals</a>
+                    <a href="#" class="tag">Vegetarian</a>
+                    <a href="#" class="tag">Falafel</a>
+                    <a href="#" class="tag">Trends</a>
+                    <a href="#" class="tag">Recipes</a>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="sidebar-box">
+                <h3>Categories</h3>
+                <div class="recent-posts-list">
+                    <a href="#">Food Guides (8)</a>
+                    <a href="#">Lifestyle (6)</a>
+                    <a href="#">Nutrition Tips (5)</a>
+                    <a href="#">Trends (4)</a>
+                    <a href="#">Recipes (3)</a>
+                    <a href="#">Behind the Scenes (2)</a>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <script>
+        // Load header and footer
+        function includeHTML(id, filePath) {
+            const container = document.getElementById(id);
+            if (!container) return;
+
+            fetch(filePath)
+                .then(response => response.text())
+                .then(data => {
+                    container.innerHTML = data;
+                    if (id === 'header') {
+                        highlightActiveLink();
+                    }
+                })
+                .catch(err => console.error('Failed to load component:', err));
+        }
+
+        function highlightActiveLink() {
+            const currentPath = window.location.pathname.split('/').pop().toLowerCase() || 'index.html';
+            const navLinks = document.querySelectorAll('#header .nav-link');
+            navLinks.forEach(link => {
+                const linkPath = link.getAttribute('href').toLowerCase();
+                if (linkPath === currentPath) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Initialize Mobile Menu Toggle
+            const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+            const mobileNav = document.getElementById('mobileNav');
+            if (mobileMenuToggle && mobileNav) {
+                mobileMenuToggle.onclick = function() {
+                    const isOpen = mobileNav.classList.toggle('open');
+                    mobileMenuToggle.textContent = isOpen ? '✕' : '☰';
+                    document.body.style.overflow = isOpen ? 'hidden' : '';
+                };
+                mobileNav.querySelectorAll('.nav-link').forEach(link => {
+                    link.onclick = () => {
+                        mobileNav.classList.remove('open');
+                        mobileMenuToggle.textContent = '☰';
+                        document.body.style.overflow = '';
+                    };
+                });
+            }
+        }
+
+        // Newsletter form submission
+        document.querySelector('.newsletter-form button').addEventListener('click', function(e) {
+            e.preventDefault();
+            const email = document.querySelector('.newsletter-form input').value;
+            if (email) {
+                alert('Thanks for subscribing! Check your email for confirmation.');
+                document.querySelector('.newsletter-form input').value = '';
+            }
+        });
+
+        includeHTML('header', 'components/header.html');
+        includeHTML('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

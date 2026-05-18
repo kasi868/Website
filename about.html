@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="images/logo2.png" type="image/png">
+  <title>About Us</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+  rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    img{
+      max-width:100%;
+      display:block;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#f8f5ef;
+      overflow-x:hidden;
+      padding-top: 80px; /* Space for the fixed header */
+    }
+
+    /* ================= HERO ================= */
+
+    .about-hero{
+
+      width:100%;
+      min-height:70vh;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.65),
+      rgba(0,0,0,0.65)),
+
+      url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1974&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-align:center;
+
+      padding:40px 5%;
+    }
+
+    .hero-content h1{
+
+      font-size:75px;
+      color:white;
+      margin-bottom:20px;
+      line-height:1.1;
+    }
+
+    .hero-content p{
+
+      font-size:22px;
+      color:#f5f5f5;
+      max-width:800px;
+      line-height:1.8;
+    }
+
+    /* ================= SECTION COMMON ================= */
+
+    .about-section{
+
+      width:100%;
+      padding:clamp(48px, 8vw, 80px) clamp(20px, 8vw, 8%);
+    }
+
+    .about-container{
+
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      gap:60px;
+
+      flex-wrap:wrap;
+    }
+
+    .about-text{
+
+      flex:1 1 320px;
+      min-width:0;
+    }
+
+    .about-text h2{
+
+      font-size:55px;
+      color:black;
+      margin-bottom:20px;
+      line-height:1.2;
+    }
+
+    .about-text p{
+
+      font-size:19px;
+      color:#555;
+      line-height:1.9;
+      margin-bottom:25px;
+    }
+
+    .about-btn{
+
+      background:#f59e0b;
+      color:black;
+
+      border:none;
+
+      padding:15px 35px;
+
+      border-radius:40px;
+
+      font-size:16px;
+
+      cursor:pointer;
+
+      transition:0.4s;
+    }
+
+    .about-btn:hover{
+
+      background:black;
+      color:#f59e0b;
+    }
+
+    .about-image{
+
+      flex:1 1 320px;
+      min-width:0;
+    }
+
+    .about-image img{
+
+      width:100%;
+      border-radius:30px;
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+      transition:0.5s;
+    }
+
+    .about-image img:hover{
+
+      transform:scale(1.03);
+    }
+
+    /* ================= SECOND SECTION ================= */
+
+    .dark-section{
+
+      background:black;
+    }
+
+    .dark-section .about-text h2,
+    .dark-section .about-text p{
+
+      color:white;
+    }
+
+    /* ================= THIRD SECTION ================= */
+
+    .cards-section{
+
+      background:#fff;
+    }
+
+    .cards-title{
+
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .cards-title h2{
+
+      font-size:60px;
+      margin-bottom:15px;
+    }
+
+    .cards-title p{
+
+      font-size:20px;
+      color:#666;
+    }
+
+    .cards-grid{
+
+      display:grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap:30px;
+    }
+
+    .info-card{
+
+      background:#f8f5ef;
+
+      border-radius:25px;
+
+      padding:30px;
+
+      text-align:center;
+
+      /* Combined entrance and hover transitions */
+      transition: opacity 0.8s ease, transform 0.8s ease, background 0.4s, color 0.4s;
+
+      box-shadow:0 5px 20px rgba(0,0,0,0.06);
+
+      /* Initial state for animation */
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .info-card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .info-card:hover{
+      transform:translateY(-10px) !important; /* Keep hover lift */
+      background:black;
+    }
+
+    .info-card:hover h3,
+    .info-card:hover p{
+
+      color:white;
+    }
+
+    .info-card img{
+
+      width:100%;
+      height:220px;
+
+      object-fit:cover;
+
+      border-radius:20px;
+
+      margin-bottom:25px;
+    }
+
+    .info-card h3{
+
+      font-size:28px;
+
+      margin-bottom:15px;
+
+      transition:0.4s;
+    }
+
+    .info-card p{
+
+      font-size:17px;
+
+      line-height:1.8;
+
+      color:#666;
+
+      transition:0.4s;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:768px){
+
+      .about-hero {
+        min-height: 50vh;
+        padding: 60px 5%;
+      }
+
+      .hero-content h1 {
+        font-size: 38px;
+      }
+
+      .hero-content p {
+        font-size: 16px;
+      }
+
+      .about-section {
+        padding: 50px 6%;
+      }
+
+      .about-container {
+        gap: 30px;
+      }
+
+      .about-text, 
+      .about-image {
+        min-width: 100%;
+      }
+
+      .dark-section .about-image {
+        order: 2;
+      }
+
+      .dark-section .about-text {
+        order: 1;
+      }
+
+      .about-text h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+      }
+
+      .about-text p {
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .cards-title h2 {
+        font-size: 34px;
+      }
+
+      .cards-title p {
+        font-size: 17px;
+      }
+
+      .info-card h3 {
+        font-size: 24px;
+      }
+    }
+
+    @media(max-width:480px) {
+      .hero-content h1 {
+        font-size: 30px;
+      }
+      .about-text h2 {
+        font-size: 28px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div id="header"></div>
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="about-hero">
+
+    <div class="hero-content">
+
+      <h1>
+        Crafted With Passion,
+        Served With Love
+      </h1>
+
+      <p>
+        Welcome to Tahiby’s Signature Shawarma — where bold flavors,
+        premium ingredients, and unforgettable dining experiences
+        come together.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SECTION 1 ================= -->
+
+  <section class="about-section">
+
+    <div class="about-container">
+
+      <div class="about-text">
+
+        <h2>
+          Our Story
+        </h2>
+
+        <p>
+          Tahiby’s Signature Shawarma started with a simple mission —
+          to serve authentic shawarma packed with flavor and made
+          fresh every day. Our recipes blend tradition with creativity,
+          creating meals customers love.
+        </p>
+
+        <p>
+          Every dish is prepared using quality ingredients,
+          handcrafted sauces, and carefully selected spices.
+        </p>
+
+        <button class="about-btn">
+          Explore Menu
+        </button>
+
+      </div>
+
+      <div class="about-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?q=80&w=1974&auto=format&fit=crop">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SECTION 2 ================= -->
+
+  <section class="about-section dark-section">
+
+    <div class="about-container">
+
+      <div class="about-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1974&auto=format&fit=crop">
+
+      </div>
+
+      <div class="about-text">
+
+        <h2>
+          Fresh Ingredients,
+          Premium Taste
+        </h2>
+
+        <p>
+          We believe great food starts with fresh ingredients.
+          From crispy vegetables to perfectly seasoned meat,
+          every item on our menu is prepared with care.
+        </p>
+
+        <p>
+          Our team focuses on cleanliness, consistency,
+          and customer satisfaction every single day.
+        </p>
+
+        <button class="about-btn">
+          Order Online
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SECTION 3 ================= -->
+
+  <section class="about-section cards-section">
+
+    <div class="cards-title">
+
+      <h2>
+        Why Choose Us
+      </h2>
+
+      <p>
+        Experience food crafted with quality and passion
+      </p>
+
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- CARD 1 -->
+
+      <div class="info-card">
+
+        <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1974&auto=format&fit=crop">
+
+        <h3>
+          Premium Quality
+        </h3>
+
+        <p>
+          Fresh ingredients and authentic recipes prepared with care.
+        </p>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="info-card">
+
+        <img
+        src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1974&auto=format&fit=crop">
+
+        <h3>
+          Fast Delivery
+        </h3>
+
+        <p>
+          Hot and delicious meals delivered quickly to your doorstep.
+        </p>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="info-card">
+
+        <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070&auto=format&fit=crop">
+
+        <h3>
+          Cozy Experience
+        </h3>
+
+        <p>
+          Enjoy a warm atmosphere and memorable dining experience.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <script>
+    // Simple function to load external HTML into a container
+    function includeHTML(id, filePath, callback) {
+      const container = document.getElementById(id);
+      if (!container) return;
+
+      fetch(filePath)
+        .then(response => response.text())
+        .then(data => {
+          container.innerHTML = data;
+          if (callback && typeof callback === 'function') {
+            callback();
+          }
+        })
+        .catch(err => console.error('Failed to load component:', err));
+    }
+
+    // Function to highlight the active navigation link
+    function highlightActiveLink() {
+      const currentPath = window.location.pathname.split('/').pop();
+      const normalizedCurrentPath = currentPath === '' ? 'index.html' : currentPath;
+
+      const navLinks = document.querySelectorAll('#header .nav-link');
+
+      navLinks.forEach(link => {
+        const linkPath = link.getAttribute('href');
+        if (linkPath === normalizedCurrentPath) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+
+      // Initialize Mobile Menu Toggle
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileNav = document.getElementById('mobileNav');
+      if (mobileMenuToggle && mobileNav) {
+        mobileMenuToggle.onclick = function() {
+          const isOpen = mobileNav.classList.toggle('open');
+          mobileMenuToggle.textContent = isOpen ? '✕' : '☰';
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        };
+        mobileNav.querySelectorAll('.nav-link').forEach(link => {
+          link.onclick = () => {
+            mobileNav.classList.remove('open');
+            mobileMenuToggle.textContent = '☰';
+            document.body.style.overflow = '';
+          };
+        });
+      }
+    }
+
+    // Scroll Animation Logic
+    function isInAnimationView(element) {
+      const rect = element.getBoundingClientRect();
+      const triggerBottom = window.innerHeight * 0.9;
+      return rect.top < triggerBottom;
+    }
+
+    function handleScrollAnimations() {
+      const cards = document.querySelectorAll('.info-card');
+      cards.forEach((card, index) => {
+        if (isInAnimationView(card)) {
+          // Staggered delay for each card
+          setTimeout(() => {
+            card.classList.add('show');
+          }, index * 150); 
+        }
+      });
+    }
+
+    // Listen for scroll and initial load
+    window.addEventListener('scroll', handleScrollAnimations);
+    window.addEventListener('load', () => {
+      // Small delay after components load to ensure cards are in DOM
+      setTimeout(handleScrollAnimations, 300);
+    });
+
+    // Initialize the components
+    includeHTML('header', 'components/header.html', highlightActiveLink);
+    includeHTML('footer', 'components/footer.html');
+  </script>
+
+</body>
+
+</html>

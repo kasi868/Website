@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Tahiby's Signature Shawarma locations in Hyderabad. Find us at Dilsukhnagar and Champapet branches with fast delivery and authentic taste.">
+    <title>Locations | Tahiby's Signature Shawarma</title>
+    <link rel="icon" href="images/logo2.png" type="image/png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: #f8f8f8;
+            padding-top: 80px;
+        }
+
+        /* =============== HERO SECTION =============== */
+        .locations-hero {
+            width: 100%;
+            height: 65vh;
+            background: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)),
+                        url('images/2shwrma.jpg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .locations-hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .locations-hero-content h1 {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .locations-hero-content p {
+            font-size: 24px;
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        /* =============== CONTAINER =============== */
+        .locations-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 80px 30px;
+        }
+
+        /* =============== BRANCH CARDS =============== */
+        .branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 40px;
+            margin-bottom: 100px;
+        }
+
+        .branch-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: all 0.5s ease;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .branch-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .branch-image {
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .branch-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .branch-card:hover .branch-image img {
+            transform: scale(1.1);
+        }
+
+        .branch-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #f59e0b;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .branch-content {
+            padding: 35px;
+        }
+
+        .branch-content h3 {
+            font-size: 26px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .branch-info {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .branch-info-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .info-icon {
+            font-size: 18px;
+            min-width: 24px;
+            text-align: center;
+            color: #f59e0b;
+        }
+
+        .hours-box {
+            background: #f8f8f8;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .hours-box h4 {
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #333;
+            letter-spacing: 0.5px;
+        }
+
+        .hours-box p {
+            margin-bottom: 5px;
+        }
+
+        .branch-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .branch-btn {
+            padding: 12px 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .branch-btn-call {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .branch-btn-call:hover {
+            background: #d97706;
+            transform: translateY(-2px);
+        }
+
+        .branch-btn-directions {
+            background: #333;
+            color: white;
+        }
+
+        .branch-btn-directions:hover {
+            background: #000;
+            transform: translateY(-2px);
+        }
+
+        .order-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .order-btn {
+            padding: 10px 14px;
+            border: 2px solid #ddd;
+            background: white;
+            color: #333;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .order-btn:hover {
+            border-color: #f59e0b;
+            color: #f59e0b;
+        }
+
+        /* =============== MAP SECTION =============== */
+        .map-section {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 100px;
+        }
+
+        .map-header {
+            padding: 40px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .map-header h2 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .map-header p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* =============== WHY VISIT SECTION =============== */
+        .why-visit-section {
+            margin-bottom: 100px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 48px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            font-size: 18px;
+            color: #666;
+        }
+
+        .why-visit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .why-visit-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .why-visit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .why-visit-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .why-visit-card h3 {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .why-visit-card p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* =============== CTA SECTION =============== */
+        .locations-cta {
+            background: linear-gradient(135deg, #333 0%, #1a1a1a 100%);
+            color: white;
+            padding: 80px 30px;
+            text-align: center;
+            border-radius: 20px;
+            margin-bottom: 100px;
+        }
+
+        .locations-cta h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .locations-cta p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            padding: 16px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-btn-primary {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .cta-btn-primary:hover {
+            background: #d97706;
+            transform: translateY(-3px);
+        }
+
+        .cta-btn-secondary {
+            background: white;
+            color: #333;
+        }
+
+        .cta-btn-secondary:hover {
+            background: #f0f0f0;
+            transform: translateY(-3px);
+        }
+
+        /* =============== ANIMATIONS =============== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =============== RESPONSIVE =============== */
+        @media(max-width: 768px) {
+            .locations-hero {
+                height: 50vh;
+            }
+
+            .locations-hero-content h1 {
+                font-size: 42px;
+            }
+
+            .locations-hero-content p {
+                font-size: 18px;
+            }
+
+            .locations-container {
+                padding: 60px 20px;
+            }
+
+            .branches-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .map-container {
+                height: 350px;
+            }
+
+            .section-title h2 {
+                font-size: 36px;
+            }
+
+            .locations-cta {
+                padding: 60px 20px;
+            }
+
+            .locations-cta h2 {
+                font-size: 32px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .cta-btn {
+                width: 100%;
+            }
+
+            .branch-buttons {
+                grid-template-columns: 1fr;
+            }
+
+            .order-buttons {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .locations-hero-content h1 {
+                font-size: 32px;
+            }
+
+            .locations-hero-content p {
+                font-size: 16px;
+            }
+
+            .branch-card {
+                border-radius: 10px;
+            }
+
+            .branch-image {
+                height: 200px;
+            }
+
+            .branch-content {
+                padding: 20px;
+            }
+
+            .branch-content h3 {
+                font-size: 20px;
+            }
+
+            .branch-info-item {
+                font-size: 13px;
+            }
+
+            .map-header {
+                padding: 25px;
+            }
+
+            .map-header h2 {
+                font-size: 24px;
+            }
+
+            .map-container {
+                height: 300px;
+            }
+
+            .why-visit-card {
+                padding: 25px;
+            }
+
+            .why-visit-card h3 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Hero Section -->
+    <section class="locations-hero">
+        <div class="locations-hero-content">
+            <h1>Our Locations</h1>
+            <p>Visit Tahiby's Signature Shawarma near you</p>
+        </div>
+    </section>
+
+    <!-- Locations Container -->
+    <div class="locations-container">
+
+        <!-- Branch Cards -->
+        <div class="branches-grid">
+
+            <!-- Branch 1: Dilsukhnagar -->
+            <div class="branch-card">
+                <div class="branch-image">
+                    <img src="images/2shwrma.jpg" alt="Dilsukhnagar Branch">
+                    <span class="branch-badge">BRANCH 1</span>
+                </div>
+                <div class="branch-content">
+                    <h3>Dilsukhnagar</h3>
+                    
+                    <div class="branch-info">
+                        <div class="branch-info-item">
+                            <span class="info-icon">📍</span>
+                            <span>Ground Floor, H NO:4-30, Saroor Nagar Circle, Vikas Nagar, No.05, Dilsukhnagar, Hyderabad, Telangana 500060</span>
+                        </div>
+                        <div class="branch-info-item">
+                            <span class="info-icon">☎</span>
+                            <span>+91 9393333333</span>
+                        </div>
+                        <div class="branch-info-item">
+                            <span class="info-icon">✉</span>
+                            <span>dilsukhnagar@tahibys.com</span>
+                        </div>
+                    </div>
+
+                    <div class="hours-box">
+                        <h4>OPENING HOURS</h4>
+                        <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+                        <p style="margin-bottom: 0;">Delivery Available</p>
+                    </div>
+
+                    <div class="branch-buttons">
+                        <button class="branch-btn branch-btn-call">📞 Call Now</button>
+                        <button class="branch-btn branch-btn-directions">🗺️ Directions</button>
+                    </div>
+
+                    <div class="order-buttons">
+                        <button class="order-btn">🍽️ Swiggy</button>
+                        <button class="order-btn">🛵 Zomato</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Branch 2: Champapet -->
+            <div class="branch-card">
+                <div class="branch-image">
+                    <img src="images/side-view-man-holds-tray-with-chicken-doner-pita-bread-with-ketchup-mayonnaise-french-fries-vegetable-salad-board.jpg" alt="Champapet Branch">
+                    <span class="branch-badge">BRANCH 2</span>
+                </div>
+                <div class="branch-content">
+                    <h3>Champapet</h3>
+                    
+                    <div class="branch-info">
+                        <div class="branch-info-item">
+                            <span class="info-icon">📍</span>
+                            <span>No.17-1-382/BR/1/6 to10, Champapet, Saroornagar, Kharmanghat, Hyderabad, Telangana 500079</span>
+                        </div>
+                        <div class="branch-info-item">
+                            <span class="info-icon">☎</span>
+                            <span>+91 9393333334</span>
+                        </div>
+                        <div class="branch-info-item">
+                            <span class="info-icon">✉</span>
+                            <span>champapet@tahibys.com</span>
+                        </div>
+                    </div>
+
+                    <div class="hours-box">
+                        <h4>OPENING HOURS</h4>
+                        <p>Mon - Sun: 10:30 AM - 11:30 PM</p>
+                        <p style="margin-bottom: 0;">Delivery Available</p>
+                    </div>
+
+                    <div class="branch-buttons">
+                        <button class="branch-btn branch-btn-call">📞 Call Now</button>
+                        <button class="branch-btn branch-btn-directions">🗺️ Directions</button>
+                    </div>
+
+                    <div class="order-buttons">
+                        <button class="order-btn">🍽️ Swiggy</button>
+                        <button class="order-btn">🛵 Zomato</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Map Section -->
+        <div class="map-section">
+            <div class="map-header">
+                <h2>Find Us On The Map</h2>
+                <p>Locate our branches easily and plan your visit</p>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3808.8652141526935!2d78.54080867346201!3d17.33625198817289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb94e5b5e5e5e5%3A0x0!2sDilsukhnagar%2C%20Hyderabad!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+        <!-- Why Visit Section -->
+        <section class="why-visit-section">
+            <div class="section-title">
+                <h2>Why Visit Tahiby's</h2>
+                <p>Experience authentic flavors with premium quality</p>
+            </div>
+            <div class="why-visit-grid">
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">🌿</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the freshest and finest ingredients sourced locally to ensure quality in every bite.</p>
+                </div>
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">⚡</div>
+                    <h3>Fast Service</h3>
+                    <p>Quick preparation without compromising on quality. Your order ready in minutes, not hours.</p>
+                </div>
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">👨‍🍳</div>
+                    <h3>Premium Quality</h3>
+                    <p>Expert chefs with years of experience crafting authentic Middle Eastern cuisine.</p>
+                </div>
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">✨</div>
+                    <h3>Authentic Taste</h3>
+                    <p>Original recipes and secret sauces that deliver the true essence of shawarma.</p>
+                </div>
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">💰</div>
+                    <h3>Best Value</h3>
+                    <p>Premium quality at affordable prices. Great food doesn't have to break the bank.</p>
+                </div>
+                <div class="why-visit-card">
+                    <div class="why-visit-icon">🏪</div>
+                    <h3>Clean & Hygienic</h3>
+                    <p>Maintained to the highest standards of cleanliness and food safety.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="locations-cta">
+            <h2>Ready for an Amazing Experience?</h2>
+            <p>Visit us today or order online for quick delivery</p>
+            <div class="cta-buttons">
+                <button class="cta-btn cta-btn-primary">Order on Swiggy</button>
+                <button class="cta-btn cta-btn-primary">Order on Zomato</button>
+                <button class="cta-btn cta-btn-secondary">📞 Call Us Now</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <script>
+        // Load header and footer
+        function includeHTML(id, filePath) {
+            const container = document.getElementById(id);
+            if (!container) return;
+
+            fetch(filePath)
+                .then(response => response.text())
+                .then(data => {
+                    container.innerHTML = data;
+                    if (id === 'header') {
+                        highlightActiveLink();
+                    }
+                })
+                .catch(err => console.error('Failed to load component:', err));
+        }
+
+        function highlightActiveLink() {
+            const currentPath = window.location.pathname.split('/').pop().toLowerCase() || 'index.html';
+            const navLinks = document.querySelectorAll('#header .nav-link');
+            navLinks.forEach(link => {
+                const linkPath = link.getAttribute('href').toLowerCase();
+                if (linkPath === currentPath) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Initialize Mobile Menu Toggle
+            const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+            const mobileNav = document.getElementById('mobileNav');
+            if (mobileMenuToggle && mobileNav) {
+                mobileMenuToggle.onclick = function() {
+                    const isOpen = mobileNav.classList.toggle('open');
+                    mobileMenuToggle.textContent = isOpen ? '✕' : '☰';
+                    document.body.style.overflow = isOpen ? 'hidden' : '';
+                };
+                mobileNav.querySelectorAll('.nav-link').forEach(link => {
+                    link.onclick = () => {
+                        mobileNav.classList.remove('open');
+                        mobileMenuToggle.textContent = '☰';
+                        document.body.style.overflow = '';
+                    };
+                });
+            }
+        }
+
+        // Branch button interactions
+        document.querySelectorAll('.branch-btn-call').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const phone = this.closest('.branch-card').querySelector('.branch-info-item:nth-child(2)').textContent.trim();
+                alert('Call us at: ' + phone);
+            });
+        });
+
+        document.querySelectorAll('.branch-btn-directions').forEach(btn => {
+            btn.addEventListener('click', function() {
+                alert('Opening Google Maps with our location...');
+            });
+        });
+
+        // CTA Button interactions
+        document.querySelectorAll('.cta-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (this.textContent.includes('Call')) {
+                    alert('Redirecting to call...');
+                } else if (this.textContent.includes('Swiggy')) {
+                    alert('Redirecting to Swiggy...');
+                } else if (this.textContent.includes('Zomato')) {
+                    alert('Redirecting to Zomato...');
+                }
+            });
+        });
+
+        includeHTML('header', 'components/header.html');
+        includeHTML('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

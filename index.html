@@ -1,0 +1,2340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="images/logo2.png" type="image/png">
+  <title>Tahiby's</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      overflow-x:hidden;
+      padding-top: 80px; /* Adjust this value based on your header's actual height */
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      height:100vh;
+
+      background:
+      /* linear-gradient(rgba(55, 55, 55, 0.75), rgba(117, 106, 106, 0.75)), */
+      url('images/delicious-fast-food-hot-dog-baking-paper-flat-lay.jpg');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-align:center;
+      padding:0 8%;
+    }
+
+    .hero-content{
+      max-width:1200px;
+    }
+
+    .hero-content h1{
+      color:white;
+      font-size:54px;
+      line-height:1.1;
+      font-weight:800;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      color:white;
+      font-size:20px;
+      line-height:1.8;
+      margin-bottom:45px;
+    }
+
+    /* BUTTONS */
+
+    .buttons{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .hero-buttons{
+      transition:gap 0.25s ease;
+    }
+
+    .hero-buttons.scrolled{
+      gap:90px;
+    }
+
+    .btn1{
+      background:white;
+      color:black;
+      padding:18px 45px;
+      border-radius:50px;
+      text-decoration:none;
+      font-size:18px;
+      font-weight:500;
+      transition:0.4s;
+    }
+
+    .btn1:hover{
+      background:orange;
+      color:white;
+    }
+
+    .btn2{
+      border:2px solid white;
+      color:white;
+      padding:18px 45px;
+      border-radius:50px;
+      text-decoration:none;
+      font-size:18px;
+      font-weight:500;
+      transition:0.4s;
+    }
+
+    .btn2:hover{
+      background:orange;
+      border-color:orange;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:992px){
+
+      .hero-content h1{
+        font-size:42px;
+      }
+
+      .hero-content p{
+        font-size:18px;
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:28px;
+      }
+
+      .hero-content p{
+        font-size:16px;
+      }
+
+      .btn1,
+      .btn2{
+        padding:10px 20px;
+        font-size:16px;
+      }
+
+      .hero-buttons.scrolled{
+        gap:55px;
+      }
+
+    }
+
+    @media(max-width:480px){
+      .hero-content h1{
+        font-size:32px;
+      }
+      .hero-content p{
+        font-size:14px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+     <!-- HEADER -->
+  <div id="header"></div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        Freshly Made. Perfectly <br>
+        Served. Every Bite, a Delight!
+      </h1>
+      <p>
+        Enjoy mouthwatering sandwiches, salads, wraps, and hot meals
+        made fresh daily - crafted with quality ingredients and served with love
+      </p>
+
+      <!-- BUTTONS -->
+      <div class="buttons hero-buttons">
+        <a href="#" class="btn1">
+          Order Now
+        </a>
+        <a href="#" class="btn2">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT US SECTION ================= -->
+  <section class="about-section">
+    <div class="about-container">
+      <!-- LEFT SIDE -->
+      <div class="about-copy">
+        <span class="about-subtitle">OUR LEGACY</span>
+        <h1 class="about-heading">
+          A Tradition of Taste, <br>
+          Crafted with Passion
+        </h1>
+        <p class="about-p">
+          At Tahiby's, we believe that great food is the foundation of great memories. 
+          Our story is one of passion, starting with a mission to bring authentic, 
+          high-quality flavors to your table every single day. We don't just cook; 
+          we craft each meal with the freshest ingredients and a commitment to excellence.
+        </p>
+
+        <!-- ICONS/FEATURES -->
+        <div class="about-features">
+          <div class="feature-item">
+            <span class="feature-icon">🌿</span>
+            <p>Fresh Produce</p>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🔥</span>
+            <p>Daily Grilled</p>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🤝</span>
+            <p>Local Sourced</p>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <p class="card-text">
+            "From our signature roasted meats to our hand-tossed salads, everything 
+            is made fresh to order, ensuring the highest standards of taste."
+          </p>
+          <button class="know-more-btn">Discover Our Story</button>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="about-visual">
+        <div class="img-wrapper">
+          <img src="images/2shwrma.jpg" loading="lazy" class="about-img" alt="Delicious Shawarma">
+          <div class="experience-badge">
+            <span class="years">12+</span>
+            <span class="text">Years of Quality</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU HIGHLIGHTS SECTION ================= -->
+  <section class="dish-section" id="menu-highlights">
+    <div class="title">
+      <h1>Menu Highlights</h1>
+      <p>Discover the flavors that define the Tahiby's experience</p>
+    </div>
+
+    <div class="highlight-container">
+      <!-- Item 1: Shawarmas (Image Left, Content Right) -->
+      <div class="highlight-row">
+        <div class="highlight-image">
+          <img src="images/2shwrma.jpg" alt="Shawarmas" loading="lazy">
+        </div>
+        <div class="highlight-content">
+          <h2>Shawarmas</h2>
+          <p>Shawarmas are the signature of Tahiby’s, crafted with perfectly marinated protein, fresh vegetables, and rich in-house sauces, all wrapped in soft, freshly prepared bread. Every bite is designed to deliver bold flavor, great texture, and a satisfying experience.</p>
+          <a href="#" class="view-btn">View Shawarmas</a>
+        </div>
+      </div>
+
+      <!-- Item 2: Combos (Content Left, Image Right) -->
+      <div class="highlight-row">
+        <div class="highlight-image">
+          <img src="images/side-view-man-holds-tray-with-chicken-doner-pita-bread-with-ketchup-mayonnaise-french-fries-vegetable-salad-board.jpg" alt="Combos" loading="lazy">
+        </div>
+        <div class="highlight-content">
+          <h2>Combos</h2>
+          <p>Combos are created for those who want a complete and fulfilling meal. Each combo brings together a main item with crispy sides and a refreshing drink, offering the perfect balance of taste, portion, and value.</p>
+          <a href="#" class="view-btn">Explore Combos</a>
+        </div>
+      </div>
+
+      <!-- Item 3: Bowls (Image Left, Content Right) -->
+      <div class="highlight-row">
+        <div class="highlight-image">
+          <img src="images/burritos-wraps-with-minced-beef-vegetables-wooden-surface.jpg" alt="Bowls" loading="lazy">
+        </div>
+        <div class="highlight-content">
+          <h2>Bowls</h2>
+          <p>Bowls provide a wholesome and convenient way to enjoy the same great flavors without the wrap. Loaded with fresh ingredients, seasoned protein, and signature sauces, they offer a balanced and filling option for any time of the day.</p>
+          <a href="#" class="view-btn">Our Bowls</a>
+        </div>
+      </div>
+
+      <!-- Item 4: Sides (Content Left, Image Right) -->
+      <div class="highlight-row">
+        <div class="highlight-image">
+          <img src="images/11f43349-9cd6-4ee1-a918-797682eb6aeb.jpg" alt="Sides" loading="lazy">
+        </div>
+        <div class="highlight-content">
+          <h2>Sides</h2>
+          <p>Sides add the perfect finishing touch to your meal. Crispy, flavorful, and satisfying, they are ideal for enhancing your overall experience and pairing perfectly with your main order.</p>
+          <a href="#" class="view-btn">Discover Sides</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- ================= FOOD SECTION ================= -->
+
+<section class="food-section">
+
+  <!-- TITLE -->
+
+  <h1 class="section-title">
+    Taste What’s Cooking
+  </h1>
+
+  <!-- FOOD CARDS -->
+
+  <div class="food-container">
+
+    <!-- CARD 1 -->
+
+    <div class="food-card">
+
+      <div class="image-box">
+
+        <img src="images/11f43349-9cd6-4ee1-a918-797682eb6aeb.jpg" loading="lazy">
+
+        <div class="stars">
+          ★★★★☆
+        </div>
+
+      </div>
+
+      <h2>Cheese Fries</h2>
+
+      <p>
+        Crispy fries with melted cheese
+      </p>
+
+      <!-- <div class="buttons">
+
+        <button class="order-btn">
+          ORDER NOW
+        </button>
+
+        <button class="contact-btn">
+          CONTACT
+        </button>
+
+      </div> -->
+
+    </div>
+
+    <!-- CARD 2 -->
+
+    <div class="food-card">
+
+      <div class="image-box">
+
+        <img src="images/burritos-wraps-with-minced-beef-vegetables-wooden-surface.jpg" loading="lazy">
+
+        <div class="stars">
+          ★★★★☆
+        </div>
+
+      </div>
+
+      <h2>Mixed Chicken</h2>
+
+      <p>
+        Savory mixed chicken
+      </p>
+
+      <!-- <div class="buttons">
+
+        <button class="order-btn">
+          ORDER NOW
+        </button>
+
+        <button class="contact-btn">
+          CONTACT
+        </button>
+
+      </div> -->
+
+    </div>
+
+    <!-- CARD 3 -->
+
+    <div class="food-card">
+
+      <div class="image-box">
+
+        <img src="images/savory-meat-wrap-with-fresh-vegetables.jpg" loading="lazy">
+
+        <div class="stars">
+          ★★★★☆
+        </div>
+
+      </div>
+
+      <h2>French Fries</h2>
+
+      <p>
+        Crispy golden fries
+      </p>
+
+      <!-- <div class="buttons">
+
+        <button class="order-btn">
+          ORDER NOW
+        </button>
+
+        <button class="contact-btn">
+          CONTACT
+        </button>
+
+      </div> -->
+
+    </div>
+
+    <!-- CARD 4 -->
+
+    <div class="food-card">
+
+      <div class="image-box">
+
+        <img src="images/c387ab4c-f364-4e8b-90f5-130fe4d8826f.jpg" loading="lazy">
+
+        <div class="stars">
+          ★★★★☆
+        </div>
+
+      </div>
+
+      <h2>Bacon Burger</h2>
+
+      <p>
+        Smoky cheesy burger
+      </p>
+
+      <!-- <div class="buttons">
+
+        <button class="order-btn">
+          ORDER NOW
+        </button>
+
+        <button class="contact-btn">
+          CONTACT
+        </button>
+
+      </div> -->
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section class="party-section">
+
+  <!-- LEFT SIDE -->
+
+  <div class="party-left">
+
+    <div class="party-content">
+
+      <h1 class="animate-text">
+        Planning A Meeting, <br>
+        Celebration, Or <br>
+        Family Gathering
+      </h1>
+
+      <p class="animate-text">
+
+        Our Party Platters are perfect for any occasion
+        — filled with freshly made sandwiches, wraps,
+        and sides that everyone will love.
+
+      </p>
+
+      <button class="animate-btn">
+
+        Order Party Platters
+        <span>→</span>
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+
+  <div class="party-right">
+
+    <img
+    src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1974&auto=format&fit=crop"
+    loading="lazy">
+
+  </div>
+
+</section>
+
+
+<!-- ================= SPECIAL SECTION ================= -->
+
+<section class="special-section">
+
+  <!-- CONTENT -->
+
+  <div class="special-content">
+
+    <h1>
+      Enjoy Something <br>
+      New Everyday
+    </h1>
+
+    <p>
+
+      Our Daily Specials feature a rotating selection of your
+      favorite dishes — from hot sandwiches and soups to
+      chef-inspired platters — all at unbeatable prices
+
+    </p>
+
+    <button>
+      SEE TODAY'S SPECIAL
+    </button>
+
+  </div>
+
+  <!-- TOP LEFT IMAGE -->
+
+  <img
+  src="https://pngimg.com/d/salad_PNG10.png"
+  loading="lazy"
+  class="img1">
+
+  <!-- TOP RIGHT IMAGE -->
+
+  <img
+  src="https://pngimg.com/d/pizza_PNG44095.png"
+  loading="lazy"
+  class="img2">
+
+  <!-- BOTTOM LEFT IMAGE -->
+
+  <img
+  src="https://pngimg.com/d/food_PNG54.png"
+  loading="lazy"
+  class="img3">
+
+  <!-- BOTTOM RIGHT IMAGE -->
+
+  <img
+  src="https://pngimg.com/d/chicken_PNG2161.png"
+  loading="lazy"
+  class="img4">
+
+</section>
+
+
+
+<!-- ================= ORDER SECTION ================= -->
+
+<section class="order-section">
+
+  <!-- CONTENT -->
+
+  <div class="order-content">
+
+    <h1>
+      Skip The Line And Order <br>
+      Your Favorites Online
+    </h1>
+
+    <p>
+
+      Choose your preferred platform for delivery
+      or pickup — fresh, fast, and convenient
+
+    </p>
+
+    <button>
+      ORDER NOW ON OUR WEBSITE
+    </button>
+
+  </div>
+
+</section>
+<!-- ================= DELIVERY SECTION ================= -->
+
+<section class="delivery-section">
+
+  <!-- LEFT SIDE -->
+
+  <div class="left-content">
+
+    <h1 class="left-text">
+      You Can Also Order On
+    </h1>
+
+    <p class="left-text">
+      Order your favorites anytime through
+    </p>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+
+  <div class="right-content">
+
+    <div class="logo-box right-logo">
+      DOORDASH
+    </div>
+
+    <div class="logo-box right-logo">
+      Uber <span>Eats</span>
+    </div>
+
+    <div class="logo-box right-logo">
+      instacart
+    </div>
+
+    <div class="logo-box right-logo">
+      GRUBHUB
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= CONTACT/ORDER CTA SECTION ================= -->
+<section class="order-cta-section">
+
+  <!-- Left Image -->
+  <div class="food-circle left-circle">
+    <img src="images/savory-meat-wrap-with-fresh-vegetables.jpg" alt="food">
+  </div>
+
+  <!-- Center Content -->
+  <div class="order-content">
+    <h1>
+      Skip The Line And Order <br>
+      Your Favorites Online
+    </h1>
+
+    <p>
+      Choose your preferred platform for delivery <br>
+      or pickup — fresh, fast, and convenient
+    </p>
+
+    <div class="btn-wrapper">
+      <button class="order-btn">
+        Order Now
+      </button>
+
+      <button class="call-btn">
+        Call Us Now
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Image -->
+  <div class="food-circle right-circle">
+    <img src="images/c387ab4c-f364-4e8b-90f5-130fe4d8826f.jpg" alt="burger">
+  </div>
+
+</section>
+
+<!-- ================= CSS ================= -->
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.order-cta-section{
+    position:relative;
+    width:100%;
+    min-height:560px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:#F6F0CF;
+
+    /* background pattern */
+    background-image:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.25) 10px, transparent 11px),
+    radial-gradient(circle at 80% 50%, rgba(255,255,255,.2) 12px, transparent 13px),
+    radial-gradient(circle at 60% 80%, rgba(255,255,255,.18) 10px, transparent 11px);
+}
+
+
+/* Center content */
+.order-cta-section .order-content{
+    text-align:center;
+    z-index:2;
+}
+
+.order-cta-section .order-content h1{
+    font-size:68px;
+    font-weight:500;
+    line-height:1.1;
+    color:#000;
+    margin-bottom:25px;
+}
+
+.order-cta-section .order-content p{
+    font-size:28px;
+    color:#111;
+    line-height:1.5;
+    margin-bottom:40px;
+}
+
+
+/* Buttons */
+.btn-wrapper{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+    font-size:28px;
+    padding:18px 42px;
+    border-radius:50px;
+}
+
+.order-btn{
+    background:#E7B245;
+    color:#000;
+}
+
+.order-btn:hover{
+    transform:translateY(-3px);
+}
+
+.call-btn{
+    background:transparent;
+    border:2px solid #222;
+}
+
+.call-btn:hover{
+    background:#fff;
+}
+
+
+/* Circular Images */
+.food-circle{
+    position:absolute;
+    width:420px;
+    height:420px;
+
+    border-radius:50%;
+    overflow:hidden;
+
+    border:12px solid white;
+}
+
+.food-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+/* Positioning */
+.left-circle{
+    top:-80px;
+    left:-100px;
+}
+
+.right-circle{
+    bottom:-90px;
+    right:-100px;
+}
+
+
+/* Responsive */
+@media(max-width:1200px){
+
+    .order-content h1{
+        font-size:45px;
+    }
+
+    .order-content p{
+        font-size:22px;
+    }
+
+    .food-circle{
+        width:280px;
+        height:280px;
+    }
+}
+
+@media(max-width:768px){
+
+    .food-circle{
+        display:none;
+    }
+
+    .order-content h1{
+        font-size:32px;
+    }
+
+    .order-content p{
+        font-size:18px;
+    }
+
+    button{
+        font-size:18px;
+        padding:14px 28px;
+    }
+
+    .btn-wrapper{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+<style>
+
+.delivery-section{
+
+  width:100%;
+
+  min-height:45vh;
+
+  background:#f5f5f5;
+
+  display:flex;
+
+  justify-content:space-between;
+  align-items:center;
+
+  padding:40px 6%;
+
+  overflow:hidden;
+
+  flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+
+.left-content{
+
+  flex:1;
+
+  min-width:300px;
+}
+
+/* HEADING */
+
+.left-content h1{
+
+  font-size:35px;
+
+  font-weight:500;
+
+  margin-bottom:15px;
+
+  opacity:0;
+
+  transform:translateY(100px);
+
+  transition:1s ease;
+}
+
+/* PARAGRAPH */
+
+.left-content p{
+
+  font-size:18px;
+
+  color:#222;
+
+  opacity:0;
+
+  transform:translateY(100px);
+
+  transition:1.2s ease;
+}
+
+/* RIGHT SIDE */
+
+.right-content{
+
+  flex:1;
+
+  min-width:280px;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  gap:25px;
+
+  flex-wrap:wrap;
+}
+
+/* LOGOS */
+
+.logo-box{
+
+  font-size:24px;
+
+  font-weight:500;
+
+  opacity:0;
+
+  transform:translateY(-100px);
+
+  transition:1s ease;
+}
+
+/* COLORS */
+
+.logo-box:nth-child(1){
+  color:#ff4d00;
+}
+
+.logo-box:nth-child(2){
+  color:black;
+}
+
+.logo-box:nth-child(2) span{
+  color:#1dbf38;
+}
+
+.logo-box:nth-child(3){
+  color:#146b3a;
+}
+
+.logo-box:nth-child(4){
+  color:#ff2b3a;
+}
+
+/* SHOW ANIMATION */
+
+.left-text.show,
+.right-logo.show{
+
+  opacity:1;
+
+  transform:translateY(0px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .delivery-section{
+
+    text-align:center;
+
+    gap:40px;
+  }
+
+  .left-content h1{
+
+    font-size:38px;
+  }
+
+  .left-content p{
+
+    font-size:18px;
+  }
+
+  .logo-box{
+
+    font-size:28px;
+  }
+
+}
+
+</style>
+
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.order-section{
+
+  width:100%;
+
+  min-height:85vh;
+
+  background:
+  
+  url('images/bgSwrma.jpg');
+
+  background-size:cover;
+
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+
+  text-align:center;
+
+  padding-top:100px;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+/* CONTENT */
+
+.order-content{
+
+  max-width:750px;
+
+  padding:20px;
+}
+
+/* HEADING */
+
+.order-content h1{
+
+  font-size:45px;
+
+  line-height:1.15;
+
+  font-weight:600;
+
+  color:rgb(255, 255, 255);
+
+  margin-bottom:25px;
+}
+
+/* PARAGRAPH */
+
+.order-content p{
+
+  font-size:18px;
+
+  line-height:1.7;
+
+  color:#ffffff;
+
+  margin-bottom:35px;
+}
+
+/* BUTTON */
+
+.order-content button{
+
+  background:rgb(255, 255, 255);
+
+  color:rgb(0, 0, 0);
+
+  border:none;
+
+  padding:18px 40px;
+
+  border-radius:50px;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+}
+
+.order-content button:hover{
+
+  background:#f5c256;
+
+  color:black;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .order-section{
+
+    min-height:70vh;
+
+    padding-top:70px;
+  }
+
+  .order-content h1{
+
+    font-size:38px;
+  }
+
+  .order-content p{
+
+    font-size:17px;
+  }
+
+  .order-content button{
+
+    padding:14px 28px;
+
+    font-size:15px;
+  }
+
+}
+
+</style>
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.party-section{
+
+  width:100%;
+
+  min-height:90vh;
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  overflow:hidden;
+}
+
+/* LEFT SIDE */
+
+.party-left{
+
+  flex:1;
+
+  min-width:350px;
+
+  background:black;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:60px;
+
+  position:relative;
+}
+
+/* BACKGROUND DESIGN */
+
+.party-left::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+  url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+
+  opacity:0.15;
+}
+
+/* CONTENT */
+
+.party-content{
+
+  position:relative;
+
+  z-index:2;
+
+  max-width:500px;
+}
+
+/* HEADING */
+
+.party-content h1{
+
+  color:white;
+
+  font-size:60px;
+
+  line-height:1.15;
+
+  font-weight:700;
+
+  margin-bottom:25px;
+
+  opacity:0;
+
+  transform:translateY(80px);
+
+  transition:1s;
+}
+
+/* PARAGRAPH */
+
+.party-content p{
+
+  color:white;
+
+  font-size:22px;
+
+  line-height:1.8;
+
+  margin-bottom:35px;
+
+  opacity:0;
+
+  transform:translateY(80px);
+
+  transition:1.2s;
+}
+
+/* BUTTON */
+
+.party-content button{
+
+  background:#f5c256;
+
+  border:none;
+
+  padding:18px 35px;
+
+  border-radius:50px;
+
+  font-size:20px;
+
+  cursor:pointer;
+
+  display:flex;
+  align-items:center;
+  gap:15px;
+
+  transition:0.4s;
+
+  opacity:0;
+
+  transform:translateY(80px);
+
+  transition:1.4s;
+}
+
+.party-content button:hover{
+
+  background:white;
+}
+
+/* SHOW ANIMATION */
+
+.party-content h1.show,
+.party-content p.show,
+.party-content button.show{
+
+  opacity:1;
+
+  transform:translateY(0px);
+}
+
+/* RIGHT SIDE */
+
+.party-right{
+
+  flex:1;
+
+  min-width:350px;
+
+  overflow:hidden;
+}
+
+.party-right img{
+
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  transition:0.5s;
+}
+
+.party-right:hover img{
+
+  transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .party-content h1{
+
+    font-size:40px;
+  }
+
+  .party-content p{
+
+    font-size:17px;
+  }
+
+  .party-content button{
+
+    font-size:16px;
+
+    padding:14px 25px;
+  }
+
+}
+
+</style>
+
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.special-section{
+
+  width:100%;
+
+  min-height:90vh;
+
+  background:#f7f3e8;
+
+  position:relative;
+
+  overflow:hidden;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:60px 5%;
+}
+
+/* CONTENT */
+
+.special-content{
+
+  text-align:center;
+
+  max-width:750px;
+
+  z-index:2;
+}
+
+/* HEADING */
+
+.special-content h1{
+
+  font-size:75px;
+
+  line-height:1.1;
+
+  font-weight:700;
+
+  margin-bottom:25px;
+}
+
+/* PARAGRAPH */
+
+.special-content p{
+
+  font-size:22px;
+
+  line-height:1.8;
+
+  color:#222;
+
+  margin-bottom:35px;
+}
+
+/* BUTTON */
+
+.special-content button{
+
+  background:black;
+
+  color:#f5c256;
+
+  border:none;
+
+  padding:18px 45px;
+
+  border-radius:50px;
+
+  font-size:20px;
+
+  cursor:pointer;
+
+  transition:0.4s;
+}
+
+.special-content button:hover{
+
+  background:#f5c256;
+
+  color:black;
+}
+
+/* IMAGES */
+
+.img1,
+.img2,
+.img3,
+.img4{
+
+  position:absolute;
+
+  opacity:0.9;
+}
+
+/* TOP LEFT */
+
+.img1{
+
+  top:20px;
+  left:-30px;
+
+  width:280px;
+}
+
+/* TOP RIGHT */
+
+.img2{
+
+  top:-20px;
+  right:-20px;
+
+  width:300px;
+}
+
+/* BOTTOM LEFT */
+
+.img3{
+
+  bottom:-20px;
+  left:-20px;
+
+  width:280px;
+}
+
+/* BOTTOM RIGHT */
+
+.img4{
+
+  bottom:-20px;
+  right:-20px;
+
+  width:300px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .special-content h1{
+
+    font-size:42px;
+  }
+
+  .special-content p{
+
+    font-size:17px;
+  }
+
+  .special-content button{
+
+    padding:14px 30px;
+
+    font-size:16px;
+  }
+
+  .img1,
+  .img2,
+  .img3,
+  .img4{
+
+    width:150px;
+  }
+
+}
+
+</style>
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.about-section{
+  width:100%;
+  min-height:90vh;
+  background: #fffdf8;
+  padding:100px 8%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.about-copy{
+  flex:1;
+  min-width:300px;
+}
+
+.about-subtitle {
+  color: #f5c256;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.about-heading{
+  font-size:58px;
+  line-height:1.1;
+  font-weight:700;
+  color:black;
+  margin-bottom:20px;
+}
+
+.about-p{
+  font-size:18px;
+  line-height:1.8;
+  color:#222;
+  margin-bottom:35px;
+  max-width:600px;
+}
+
+.about-features {
+  display: flex;
+  gap: 35px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.feature-item {
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 26px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.feature-item p {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #555;
+  letter-spacing: 0.5px;
+}
+
+.about-card{
+  background: white;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+  width:100%;
+  max-width: 600px;
+  border-left: 6px solid #f5c256;
+}
+
+.know-more-btn{
+  background: #000;
+  color: #f5c256;
+  border:none;
+  padding: 16px 35px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor:pointer;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.know-more-btn:hover {
+  background: #f5c256;
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(245, 194, 86, 0.3);
+}
+
+.card-text{
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+  font-style: italic;
+}
+
+.about-visual{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.img-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.experience-badge {
+  position: absolute;
+  bottom: 5%;
+  right: -20px;
+  background: #000;
+  color: #fff;
+  padding: 25px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  z-index: 3;
+  min-width: 140px;
+}
+
+.experience-badge .years {
+  font-size: 38px;
+  font-weight: 800;
+  color: #f5c256;
+  display: block;
+  line-height: 1;
+}
+
+.experience-badge .text {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-img{
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+  position:relative;
+  z-index:2;
+  animation:floatBurger 4s ease-in-out infinite;
+}
+
+@media(max-width:992px){
+  .about-heading{ font-size:48px; }
+  .experience-badge { right: 0; }
+}
+
+@media(max-width:768px){
+  .about-section{ padding:60px 5%; }
+  .about-heading{ font-size:36px; }
+  .about-p{ font-size:16px; }
+  .about-img{ width:70%; }
+  .about-features { justify-content: center; }
+  .experience-badge { padding: 15px; min-width: 110px; }
+  .experience-badge .years { font-size: 28px; }
+}
+
+.food-section{
+
+  width:100%;
+
+  padding:5px 2%;
+
+  padding-bottom: 50px;
+
+  background:#faf8f3;
+
+  overflow:hidden;
+}
+
+/* TITLE */
+
+.section-title{
+
+  text-align:center;
+
+  font-size:48px;
+
+  font-weight:700;
+
+  margin-bottom:45px;
+
+  opacity:0;
+
+  transform:translateY(60px);
+
+  transition:1s;
+}
+
+.section-title.show{
+
+  opacity:1;
+
+  transform:translateY(0px);
+}
+
+/* CONTAINER */
+
+.food-container{
+
+  display:flex;
+
+  gap:35px;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+}
+
+/* CARD */
+
+.food-card{
+
+  width:400px;
+  
+
+  background:white;
+
+  border-radius:18px;
+
+  padding:25px;
+
+  box-shadow:0 5px 15px rgba(0,0,0,0.06);
+
+  opacity:0;
+
+  transition:1s ease;
+
+  position:relative;
+
+  transform:translateX(-220px);
+}
+
+/* SHOW */
+
+.food-card.show{
+
+  opacity:1;
+
+  transform:translateX(0px);
+}
+
+/* IMAGE */
+
+.image-box{
+
+  width:100%;
+  height:330px;
+
+  background:#f1e7d7;
+
+  border-radius:14px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+.image-box img{
+
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+
+  transition:0.4s;
+}
+
+.food-card:hover .image-box img{
+
+  transform:scale(1.08);
+}
+
+/* STARS */
+
+.stars{
+
+  position:absolute;
+
+  right:10px;
+  bottom:8px;
+
+  font-size:18px;
+  color:#f5b301;
+}
+
+/* TEXT */
+
+.food-card h2{
+
+  font-size:26px;
+
+  margin-top:15px;
+  margin-bottom:8px;
+}
+
+.food-card p{
+
+  font-size:16px;
+
+  color:#777;
+
+  margin-bottom:28px;
+}
+
+/* BUTTONS */
+
+.buttons{
+
+  display:flex;
+
+  gap:10px;
+}
+
+/* ORDER BUTTON */
+
+.order-btn{
+
+  flex:1;
+
+  background:#f5c256;
+
+  border:none;
+
+  padding:10px;
+
+  font-size:13px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.order-btn:hover{
+
+  background:black;
+  color:white;
+}
+
+/* CONTACT BUTTON */
+
+.contact-btn{
+
+  flex:1;
+
+  background:white;
+
+  border:1px solid #333;
+
+  padding:10px;
+
+  font-size:13px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.contact-btn:hover{
+
+  background:black;
+  color:white;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .section-title{
+    font-size:34px;
+  }
+
+  .food-card{
+    width:100%;
+    max-width:400px;
+    transform:translateX(-80px);
+  }
+
+}
+
+</style>
+
+
+<!-- ================= CSS ================= -->
+
+<style>
+
+.dish-section{
+  width:100%;
+  padding:120px 8%;
+  background:#ffffff;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:80px;
+}
+
+.title h1{
+  font-size:52px;
+  font-weight:700;
+  margin-bottom:10px;
+  color: #1a1a1a;
+}
+
+.title p{
+  font-size:18px;
+  color:#666;
+  letter-spacing: 1px;
+}
+
+.highlight-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.highlight-row {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  margin-bottom: 120px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.highlight-row.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.highlight-row:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.highlight-image {
+  flex: 1;
+  position: relative;
+}
+
+.highlight-image::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: -20px;
+  bottom: -20px;
+  background: #f5c256;
+  border-radius: 30px;
+  z-index: -1;
+  opacity: 0.15;
+}
+
+.highlight-row:nth-child(even) .highlight-image::before {
+  left: -20px;
+  right: 20px;
+}
+
+.highlight-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: transform 0.5s ease;
+}
+
+.highlight-row:hover .highlight-image img {
+  transform: scale(1.02);
+}
+
+.highlight-content {
+  flex: 1;
+}
+
+.highlight-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.highlight-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 35px;
+}
+
+.view-btn {
+  display: inline-block;
+  padding: 15px 35px;
+  background: #f5c256;
+  color: #000;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s;
+  box-shadow: 0 8px 15px rgba(245, 194, 86, 0.2);
+}
+
+.view-btn:hover {
+  background: #000;
+  color: #f5c256;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+@media(max-width:992px){
+  .highlight-row { gap: 40px; }
+  .highlight-content h2 { font-size: 34px; }
+  .highlight-image img { height: 350px; }
+}
+
+@media(max-width:768px){
+  .dish-section { padding: 80px 5%; }
+  .highlight-row, .highlight-row:nth-child(even) { 
+    flex-direction: column; 
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  .highlight-image img { height: 300px; }
+  .title h1 { font-size: 38px; }
+}
+</style>
+<!-- ================= ANIMATIONS ================= -->
+
+<style>
+
+.about-subtitle,
+.about-heading,
+.about-p,
+.about-features,
+.about-card,
+.about-visual{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.8s ease-out;
+}
+
+.about-subtitle { transition-delay: 0.1s; }
+.about-heading { transition-delay: 0.2s; }
+.about-p { transition-delay: 0.3s; }
+.about-features { transition-delay: 0.4s; }
+.about-card { transition-delay: 0.5s; }
+.about-visual { 
+  transition-delay: 0.6s; 
+  transform: scale(0.9);
+}
+
+.about-copy.show .about-subtitle,
+.about-copy.show .about-heading,
+.about-copy.show .about-p,
+.about-copy.show .about-features,
+.about-copy.show .about-card,
+.about-visual.show{
+  opacity:1;
+  transform:translateY(0) scale(1);
+}
+
+@keyframes floatBurger{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+@keyframes leftAnimation{
+
+  from{
+    opacity:0;
+    transform:translateX(-50px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateX(0px);
+  }
+
+}
+
+@keyframes rightAnimation{
+
+  from{
+    opacity:0;
+    transform:translateX(50px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateX(0px);
+  }
+
+}
+
+</style>
+
+  <!-- FOOTER CONTAINER -->
+  <div id="footer"></div>
+
+
+
+  <script>
+    // Simple function to load external HTML into a container
+    function includeHTML(id, filePath, callback) {
+      const container = document.getElementById(id);
+      if (!container) return; // Exit if the container doesn't exist
+
+      fetch(filePath)
+        .then(response => response.text())
+        .then(data => {
+          container.innerHTML = data;
+          if (callback && typeof callback === 'function') {
+            callback();
+          }
+        })
+        .catch(err => console.error('Failed to load component:', err));
+    }
+
+    // Function to highlight the active navigation link
+    function highlightActiveLink() {
+      const currentPath = window.location.pathname.split('/').pop(); // Get the current page filename (e.g., "index.html")
+      // Handle the case where currentPath is empty (e.g., root URL like "http://localhost:5500/")
+      const normalizedCurrentPath = currentPath === '' ? 'index.html' : currentPath;
+
+      // Select all nav links within the header (assuming header is loaded into #header)
+      const navLinks = document.querySelectorAll('#header .nav-link');
+
+      navLinks.forEach(link => {
+        const linkPath = link.getAttribute('href');
+        if (linkPath === normalizedCurrentPath) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active'); // Ensure other links are not active
+        }
+      });
+
+      // Initialize Mobile Menu Toggle
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileNav = document.getElementById('mobileNav');
+      if (mobileMenuToggle && mobileNav) {
+        mobileMenuToggle.onclick = function() {
+          const isOpen = mobileNav.classList.toggle('open');
+          mobileMenuToggle.textContent = isOpen ? '✕' : '☰';
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        };
+        mobileNav.querySelectorAll('.nav-link').forEach(link => {
+          link.onclick = () => {
+            mobileNav.classList.remove('open');
+            mobileMenuToggle.textContent = '☰';
+            document.body.style.overflow = '';
+          };
+        });
+      }
+    }
+
+function isInAnimationView(element){
+  const rect = element.getBoundingClientRect();
+  const triggerBottom = window.innerHeight * 0.85;
+  const triggerTop = window.innerHeight * 0.05;
+
+  return rect.top < triggerBottom && rect.bottom > triggerTop;
+}
+
+function toggleScrollAnimation(element, className = "show"){
+  if(!element) return;
+
+  element.classList.toggle(className, isInAnimationView(element));
+}
+
+function handleScrollAnimations(){
+
+  let heroButtons =
+  document.querySelector(".hero-buttons");
+
+  if(heroButtons){
+    heroButtons.classList.toggle("scrolled", window.scrollY > 30);
+  }
+
+  let aboutCopy =
+  document.querySelector(".about-copy");
+
+  let aboutVisual =
+  document.querySelector(".about-visual");
+
+  toggleScrollAnimation(aboutCopy);
+  toggleScrollAnimation(aboutVisual);
+
+  let highlights = document.querySelectorAll(".highlight-row");
+  highlights.forEach(row => {
+    toggleScrollAnimation(row);
+  });
+
+  let title =
+  document.querySelector(".section-title");
+
+  let cards =
+  document.querySelectorAll(".food-card");
+
+  // TITLE ANIMATION
+
+  toggleScrollAnimation(title);
+
+  // CARD ANIMATION
+
+  cards.forEach(card => {
+
+    toggleScrollAnimation(card);
+
+  });
+
+}
+window.addEventListener("scroll", function(){
+
+  let texts =
+  document.querySelectorAll(".animate-text");
+
+  let button =
+  document.querySelector(".animate-btn");
+
+  let trigger =
+  window.innerHeight * 0.85;
+
+  texts.forEach(text => {
+
+    if(text.getBoundingClientRect().top < trigger){
+
+      text.classList.add("show");
+    }
+
+  });
+
+  if(button.getBoundingClientRect().top < trigger){
+
+    button.classList.add("show");
+  }
+
+});
+
+window.addEventListener("scroll", function(){
+
+  let leftTexts =
+  document.querySelectorAll(".left-text");
+
+  let rightLogos =
+  document.querySelectorAll(".right-logo");
+
+  let trigger =
+  window.innerHeight * 0.85;
+
+  // LEFT TEXT
+
+  leftTexts.forEach(text => {
+
+    if(text.getBoundingClientRect().top < trigger){
+
+      text.classList.add("show");
+    }
+
+  });
+
+  // RIGHT LOGOS
+
+  rightLogos.forEach(logo => {
+
+    if(logo.getBoundingClientRect().top < trigger){
+
+      logo.classList.add("show");
+    }
+
+  });
+
+});
+
+const orderBtn = document.querySelector(".order-btn");
+const callBtn = document.querySelector(".call-btn");
+
+orderBtn.addEventListener("click", () => {
+    alert("Order page");
+});
+
+callBtn.addEventListener("click", () => {
+    alert("Calling...");
+}); 
+
+
+window.addEventListener("scroll", handleScrollAnimations);
+window.addEventListener("load", handleScrollAnimations);
+
+    // Initialize the components
+    // Load header and then highlight the active link
+    includeHTML('header', 'components/header.html', highlightActiveLink);
+    includeHTML('footer', 'components/footer.html');
+  </script>
+
+</body>
+
+</html>
